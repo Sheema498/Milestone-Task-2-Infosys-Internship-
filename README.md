@@ -62,27 +62,9 @@ Milestone Task-2/
 
 ---
 
-## 🔄 System Architecture Diagram
+## 🔄 Diagrams
 
-![System Architecture](screenshots/architecture.png)
-
----
-
-## 📸 Screenshots
-
-### 🔹 Log Generation Output
-
-![Log Output](screenshots/log_output.png)
-
-### 🔹 Pipeline Execution
-
-![Pipeline](screenshots/pipeline.png)
-
-### 🔹 GitHub Upload
-
-![GitHub](screenshots/github.png)
-
----
+(Diagrams/Log Processing Workflow Diagram.png)
 
 ## ▶️ How to Run
 
